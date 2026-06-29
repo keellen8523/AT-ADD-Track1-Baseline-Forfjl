@@ -1,0 +1,20 @@
+# Environments
+.venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Data and Models
+T1/
+models/
+*.pt
+*.pth
+*.ckpt
+
+# Logs and Experiments
+exp/
+*.log
+
+# Backups
+*backup*
+*.bak
